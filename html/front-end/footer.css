@@ -1,0 +1,29 @@
+.footer {
+    background-color: #111111;
+    color: #f5f0e6;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+}
+.footer p {
+    margin: 0;
+    font-size: 14px;
+    color: #f5f0e6;
+}
+.footer ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+.footer ul li a {
+    color: #f5f0e6;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}

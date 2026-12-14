@@ -1,0 +1,21 @@
+table {
+    width: 100%;
+    text-align: left;
+    text-color: red;
+}
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;     
+}
+
+th {
+    text-align: center;
+}
+td {
+    text-align: center;
+    color: yellow;
+    background-color: blue;
+}
+tr:hover {
+    background-color: black;
+}

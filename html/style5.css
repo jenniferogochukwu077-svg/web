@@ -1,0 +1,31 @@
+table {
+    width: 100%;
+    text-align: center;
+    text color: yellow;
+}
+table, th, td {
+    border: 2px solid black;
+    border-collapse: collapse;
+    font-family:Arial;
+    font-size: 16px;
+
+}
+td {
+    text-align: center;
+    color: brown;
+    background-color: none;
+    padding: 15px;
+}
+th {
+    background-color: aqua;
+    color: white;
+}
+border {
+    border-spacing: 80%;
+}
+th {
+    text-transform: uppercase;
+}
+caption {
+    text-align: center;
+}
